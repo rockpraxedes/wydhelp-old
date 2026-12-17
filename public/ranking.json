@@ -3468,9 +3468,9 @@
       "points": 0
     },
     {
-      "charName": "Campa",
-      "class": 1,
-      "subClass": 2,
+      "charName": "HeavensD00R",
+      "class": 3,
+      "subClass": 1,
       "wins": 0,
       "kills": 0,
       "deaths": 3,
@@ -3486,9 +3486,9 @@
       "points": 0
     },
     {
-      "charName": "HeavensD00R",
-      "class": 3,
-      "subClass": 1,
+      "charName": "Campa",
+      "class": 1,
+      "subClass": 2,
       "wins": 0,
       "kills": 0,
       "deaths": 3,
