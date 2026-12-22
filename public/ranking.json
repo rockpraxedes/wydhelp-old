@@ -3081,18 +3081,18 @@
       "points": 6
     },
     {
-      "charName": "DoiaTK",
-      "class": 0,
-      "subClass": 0,
+      "charName": "-Havockz",
+      "class": 2,
+      "subClass": 1,
       "wins": 1,
       "kills": 0,
       "deaths": 3,
       "points": 6
     },
     {
-      "charName": "-Havockz",
-      "class": 2,
-      "subClass": 1,
+      "charName": "DoiaTK",
+      "class": 0,
+      "subClass": 0,
       "wins": 1,
       "kills": 0,
       "deaths": 3,
@@ -3234,18 +3234,18 @@
       "points": 5
     },
     {
-      "charName": "VERIMARK",
+      "charName": "JOST",
       "class": 0,
-      "subClass": 0,
+      "subClass": 1,
       "wins": 1,
       "kills": 1,
       "deaths": 6,
       "points": 5
     },
     {
-      "charName": "JOST",
+      "charName": "VERIMARK",
       "class": 0,
-      "subClass": 1,
+      "subClass": 0,
       "wins": 1,
       "kills": 1,
       "deaths": 6,
@@ -3261,7 +3261,7 @@
       "points": 5
     },
     {
-      "charName": "100COMPAIXAO",
+      "charName": "TkTrakiinAsS",
       "class": 0,
       "subClass": 2,
       "wins": 1,
@@ -3270,7 +3270,7 @@
       "points": 5
     },
     {
-      "charName": "TkTrakiinAsS",
+      "charName": "100COMPAIXAO",
       "class": 0,
       "subClass": 2,
       "wins": 1,
@@ -3774,7 +3774,7 @@
       "points": 0
     },
     {
-      "charName": "Imbonha",
+      "charName": "YaangMau",
       "class": 3,
       "subClass": 3,
       "wins": 0,
@@ -3792,15 +3792,6 @@
       "points": 0
     },
     {
-      "charName": "theKarma",
-      "class": 0,
-      "subClass": 0,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 0,
-      "points": 0
-    },
-    {
       "charName": "Spopovich",
       "class": 3,
       "subClass": 3,
@@ -3810,7 +3801,16 @@
       "points": 0
     },
     {
-      "charName": "YaangMau",
+      "charName": "theKarma",
+      "class": 0,
+      "subClass": 0,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 0,
+      "points": 0
+    },
+    {
+      "charName": "Imbonha",
       "class": 3,
       "subClass": 3,
       "wins": 0,
@@ -3891,8 +3891,8 @@
       "points": 0
     },
     {
-      "charName": "Masterlunks",
-      "class": 2,
+      "charName": "poppyz",
+      "class": 1,
       "subClass": 0,
       "wins": 0,
       "kills": 0,
@@ -3918,8 +3918,8 @@
       "points": 0
     },
     {
-      "charName": "poppyz",
-      "class": 1,
+      "charName": "Ratoso",
+      "class": 0,
       "subClass": 0,
       "wins": 0,
       "kills": 0,
@@ -3936,9 +3936,9 @@
       "points": 0
     },
     {
-      "charName": "Ratoso",
+      "charName": "Tk-Maligno1",
       "class": 0,
-      "subClass": 0,
+      "subClass": 1,
       "wins": 0,
       "kills": 0,
       "deaths": 3,
@@ -3990,9 +3990,9 @@
       "points": 0
     },
     {
-      "charName": "Tk-Maligno1",
-      "class": 0,
-      "subClass": 1,
+      "charName": "Masterlunks",
+      "class": 2,
+      "subClass": 0,
       "wins": 0,
       "kills": 0,
       "deaths": 3,
@@ -4134,8 +4134,8 @@
       "points": 0
     },
     {
-      "charName": "oliveselos",
-      "class": 3,
+      "charName": "Forseti-",
+      "class": 2,
       "subClass": 3,
       "wins": 0,
       "kills": 0,
@@ -4143,8 +4143,8 @@
       "points": 0
     },
     {
-      "charName": "Forseti-",
-      "class": 2,
+      "charName": "oliveselos",
+      "class": 3,
       "subClass": 3,
       "wins": 0,
       "kills": 0,
