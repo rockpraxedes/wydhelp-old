@@ -13,10 +13,10 @@
       "charName": "mrmrmrmmrrmm",
       "class": 1,
       "subClass": 2,
-      "wins": 22,
+      "wins": 23,
       "kills": 1,
       "deaths": 14,
-      "points": 104
+      "points": 110
     },
     {
       "charName": "Ramone",
@@ -32,9 +32,18 @@
       "class": 2,
       "subClass": 3,
       "wins": 21,
-      "kills": 226,
-      "deaths": 160,
-      "points": 93
+      "kills": 231,
+      "deaths": 163,
+      "points": 92
+    },
+    {
+      "charName": "Mag0Negr0",
+      "class": 3,
+      "subClass": 2,
+      "wins": 21,
+      "kills": 455,
+      "deaths": 168,
+      "points": 83
     },
     {
       "charName": "BIXOGRILO",
@@ -59,18 +68,9 @@
       "class": 3,
       "subClass": 3,
       "wins": 19,
-      "kills": 1302,
-      "deaths": 138,
-      "points": 77
-    },
-    {
-      "charName": "Mag0Negr0",
-      "class": 3,
-      "subClass": 2,
-      "wins": 20,
-      "kills": 448,
-      "deaths": 165,
-      "points": 77
+      "kills": 1335,
+      "deaths": 141,
+      "points": 76
     },
     {
       "charName": "lBlackLabeL",
@@ -95,18 +95,18 @@
       "class": 0,
       "subClass": 1,
       "wins": 17,
-      "kills": 88,
-      "deaths": 158,
-      "points": 61
+      "kills": 90,
+      "deaths": 160,
+      "points": 60
     },
     {
       "charName": "Ducortes",
       "class": 0,
       "subClass": 3,
       "wins": 16,
-      "kills": 59,
-      "deaths": 140,
-      "points": 60
+      "kills": 61,
+      "deaths": 143,
+      "points": 59
     },
     {
       "charName": "-MDChefe",
@@ -122,9 +122,9 @@
       "class": 1,
       "subClass": 0,
       "wins": 15,
-      "kills": 707,
-      "deaths": 96,
-      "points": 54
+      "kills": 718,
+      "deaths": 98,
+      "points": 53
     },
     {
       "charName": "JudiBomker",
@@ -136,6 +136,15 @@
       "points": 53
     },
     {
+      "charName": "-Caraxes",
+      "class": 2,
+      "subClass": 0,
+      "wins": 13,
+      "kills": 22,
+      "deaths": 108,
+      "points": 52
+    },
+    {
       "charName": "-Hawk-",
       "class": 3,
       "subClass": 2,
@@ -145,30 +154,21 @@
       "points": 52
     },
     {
+      "charName": "-Khaleesi-",
+      "class": 1,
+      "subClass": 0,
+      "wins": 10,
+      "kills": 19,
+      "deaths": 116,
+      "points": 47
+    },
+    {
       "charName": "AVAL0N",
       "class": 2,
       "subClass": 1,
       "wins": 14,
-      "kills": 41,
-      "deaths": 19,
-      "points": 46
-    },
-    {
-      "charName": "-Caraxes",
-      "class": 2,
-      "subClass": 0,
-      "wins": 12,
-      "kills": 19,
-      "deaths": 105,
-      "points": 46
-    },
-    {
-      "charName": "MaViK",
-      "class": 2,
-      "subClass": 0,
-      "wins": 11,
-      "kills": 15,
-      "deaths": 82,
+      "kills": 42,
+      "deaths": 22,
       "points": 45
     },
     {
@@ -179,6 +179,24 @@
       "kills": 159,
       "deaths": 72,
       "points": 44
+    },
+    {
+      "charName": "MaViK",
+      "class": 2,
+      "subClass": 0,
+      "wins": 11,
+      "kills": 15,
+      "deaths": 85,
+      "points": 44
+    },
+    {
+      "charName": "-Azkaban-",
+      "class": 3,
+      "subClass": 1,
+      "wins": 10,
+      "kills": 45,
+      "deaths": 59,
+      "points": 43
     },
     {
       "charName": "-NicolasG-",
@@ -195,17 +213,8 @@
       "subClass": 1,
       "wins": 12,
       "kills": 60,
-      "deaths": 143,
-      "points": 41
-    },
-    {
-      "charName": "-Khaleesi-",
-      "class": 1,
-      "subClass": 0,
-      "wins": 9,
-      "kills": 17,
-      "deaths": 113,
-      "points": 41
+      "deaths": 146,
+      "points": 40
     },
     {
       "charName": "C4RIKA",
@@ -217,33 +226,6 @@
       "points": 38
     },
     {
-      "charName": "An?ra?e",
-      "class": 3,
-      "subClass": 2,
-      "wins": 13,
-      "kills": 64,
-      "deaths": 147,
-      "points": 37
-    },
-    {
-      "charName": "-Azkaban-",
-      "class": 3,
-      "subClass": 1,
-      "wins": 9,
-      "kills": 42,
-      "deaths": 56,
-      "points": 37
-    },
-    {
-      "charName": "-KZERO-",
-      "class": 0,
-      "subClass": 1,
-      "wins": 7,
-      "kills": 26,
-      "deaths": 17,
-      "points": 37
-    },
-    {
       "charName": "10110101100",
       "class": 3,
       "subClass": 3,
@@ -253,13 +235,31 @@
       "points": 37
     },
     {
+      "charName": "An?ra?e",
+      "class": 3,
+      "subClass": 2,
+      "wins": 13,
+      "kills": 65,
+      "deaths": 150,
+      "points": 36
+    },
+    {
+      "charName": "-KZERO-",
+      "class": 0,
+      "subClass": 1,
+      "wins": 7,
+      "kills": 30,
+      "deaths": 20,
+      "points": 36
+    },
+    {
       "charName": "-MendiguTK-",
       "class": 2,
       "subClass": 3,
       "wins": 9,
-      "kills": 68,
-      "deaths": 94,
-      "points": 36
+      "kills": 70,
+      "deaths": 97,
+      "points": 35
     },
     {
       "charName": "Pr?Hist?rico",
@@ -284,9 +284,9 @@
       "class": 2,
       "subClass": 2,
       "wins": 17,
-      "kills": 82,
-      "deaths": 151,
-      "points": 34
+      "kills": 83,
+      "deaths": 154,
+      "points": 33
     },
     {
       "charName": "-Dream0n-",
@@ -295,15 +295,6 @@
       "wins": 11,
       "kills": 57,
       "deaths": 121,
-      "points": 33
-    },
-    {
-      "charName": "-Bicu?o",
-      "class": 3,
-      "subClass": 3,
-      "wins": 11,
-      "kills": 51,
-      "deaths": 128,
       "points": 33
     },
     {
@@ -325,6 +316,24 @@
       "points": 32
     },
     {
+      "charName": "-Bicu?o",
+      "class": 3,
+      "subClass": 3,
+      "wins": 11,
+      "kills": 51,
+      "deaths": 131,
+      "points": 32
+    },
+    {
+      "charName": "-oliveedu-",
+      "class": 0,
+      "subClass": 2,
+      "wins": 12,
+      "kills": 12,
+      "deaths": 162,
+      "points": 32
+    },
+    {
       "charName": "TIROSA",
       "class": 2,
       "subClass": 0,
@@ -341,6 +350,15 @@
       "kills": 41,
       "deaths": 138,
       "points": 30
+    },
+    {
+      "charName": "JAVCS",
+      "class": 3,
+      "subClass": 3,
+      "wins": 10,
+      "kills": 60,
+      "deaths": 124,
+      "points": 28
     },
     {
       "charName": "-CIRIGA-",
@@ -383,35 +401,17 @@
       "class": 3,
       "subClass": 2,
       "wins": 7,
-      "kills": 27,
-      "deaths": 71,
-      "points": 26
+      "kills": 28,
+      "deaths": 74,
+      "points": 25
     },
     {
       "charName": "PeixeVoador",
       "class": 0,
       "subClass": 0,
       "wins": 10,
-      "kills": 20,
-      "deaths": 126,
-      "points": 26
-    },
-    {
-      "charName": "-oliveedu-",
-      "class": 0,
-      "subClass": 2,
-      "wins": 11,
-      "kills": 11,
-      "deaths": 159,
-      "points": 26
-    },
-    {
-      "charName": "MINEIRINHO0",
-      "class": 1,
-      "subClass": 0,
-      "wins": 7,
-      "kills": 35,
-      "deaths": 88,
+      "kills": 21,
+      "deaths": 129,
       "points": 25
     },
     {
@@ -424,12 +424,12 @@
       "points": 24
     },
     {
-      "charName": "PescadorO1",
+      "charName": "MINEIRINHO0",
       "class": 1,
       "subClass": 0,
-      "wins": 5,
-      "kills": 35,
-      "deaths": 35,
+      "wins": 7,
+      "kills": 36,
+      "deaths": 91,
       "points": 24
     },
     {
@@ -442,12 +442,12 @@
       "points": 24
     },
     {
-      "charName": "Ragnnnarok",
-      "class": 3,
-      "subClass": 3,
-      "wins": 9,
-      "kills": 209,
-      "deaths": 91,
+      "charName": "PescadorO1",
+      "class": 1,
+      "subClass": 0,
+      "wins": 5,
+      "kills": 35,
+      "deaths": 38,
       "points": 23
     },
     {
@@ -460,20 +460,20 @@
       "points": 23
     },
     {
-      "charName": "PuNlShER",
-      "class": 3,
-      "subClass": 2,
-      "wins": 10,
-      "kills": 229,
-      "deaths": 140,
-      "points": 22
-    },
-    {
-      "charName": "JAVCS",
+      "charName": "Ragnnnarok",
       "class": 3,
       "subClass": 3,
       "wins": 9,
-      "kills": 58,
+      "kills": 214,
+      "deaths": 94,
+      "points": 22
+    },
+    {
+      "charName": "xPesTinHa10x",
+      "class": 2,
+      "subClass": 3,
+      "wins": 9,
+      "kills": 141,
       "deaths": 121,
       "points": 22
     },
@@ -514,12 +514,12 @@
       "points": 21
     },
     {
-      "charName": "MISUGIK",
-      "class": 1,
-      "subClass": 1,
-      "wins": 11,
-      "kills": 65,
-      "deaths": 179,
+      "charName": "PuNlShER",
+      "class": 3,
+      "subClass": 2,
+      "wins": 10,
+      "kills": 231,
+      "deaths": 143,
       "points": 21
     },
     {
@@ -532,15 +532,6 @@
       "points": 21
     },
     {
-      "charName": "Kizar",
-      "class": 2,
-      "subClass": 0,
-      "wins": 9,
-      "kills": 43,
-      "deaths": 118,
-      "points": 21
-    },
-    {
       "charName": "NoReflow",
       "class": 3,
       "subClass": 3,
@@ -550,21 +541,21 @@
       "points": 21
     },
     {
-      "charName": "OnlyHead",
-      "class": 3,
-      "subClass": 2,
-      "wins": 9,
-      "kills": 48,
-      "deaths": 133,
+      "charName": "MISUGIK",
+      "class": 1,
+      "subClass": 1,
+      "wins": 11,
+      "kills": 66,
+      "deaths": 182,
       "points": 20
     },
     {
-      "charName": "Candido",
+      "charName": "Kizar",
       "class": 2,
-      "subClass": 3,
-      "wins": 4,
-      "kills": 28,
-      "deaths": 60,
+      "subClass": 0,
+      "wins": 9,
+      "kills": 43,
+      "deaths": 121,
       "points": 20
     },
     {
@@ -595,13 +586,31 @@
       "points": 19
     },
     {
+      "charName": "OnlyHead",
+      "class": 3,
+      "subClass": 2,
+      "wins": 9,
+      "kills": 50,
+      "deaths": 136,
+      "points": 19
+    },
+    {
+      "charName": "Candido",
+      "class": 2,
+      "subClass": 3,
+      "wins": 4,
+      "kills": 29,
+      "deaths": 63,
+      "points": 19
+    },
+    {
       "charName": "-Leuname-",
       "class": 1,
       "subClass": 2,
       "wins": 6,
-      "kills": 21,
-      "deaths": 64,
-      "points": 19
+      "kills": 23,
+      "deaths": 67,
+      "points": 18
     },
     {
       "charName": "?uriosa",
@@ -622,15 +631,6 @@
       "points": 18
     },
     {
-      "charName": "-xSPYx-",
-      "class": 3,
-      "subClass": 3,
-      "wins": 4,
-      "kills": 4,
-      "deaths": 32,
-      "points": 18
-    },
-    {
       "charName": "BauNorth1",
       "class": 1,
       "subClass": 250,
@@ -640,6 +640,15 @@
       "points": 18
     },
     {
+      "charName": "-xSPYx-",
+      "class": 3,
+      "subClass": 3,
+      "wins": 4,
+      "kills": 4,
+      "deaths": 33,
+      "points": 17
+    },
+    {
       "charName": "-Jungler-",
       "class": 1,
       "subClass": 1,
@@ -647,15 +656,6 @@
       "kills": 0,
       "deaths": 10,
       "points": 17
-    },
-    {
-      "charName": "xPesTinHa10x",
-      "class": 2,
-      "subClass": 3,
-      "wins": 8,
-      "kills": 133,
-      "deaths": 119,
-      "points": 16
     },
     {
       "charName": "--Pirata--",
@@ -701,6 +701,15 @@
       "kills": 10,
       "deaths": 60,
       "points": 14
+    },
+    {
+      "charName": "F3N1X",
+      "class": 0,
+      "subClass": 0,
+      "wins": 10,
+      "kills": 239,
+      "deaths": 87,
+      "points": 13
     },
     {
       "charName": "OOGAARCIA",
@@ -766,21 +775,21 @@
       "points": 12
     },
     {
+      "charName": "Tenshinham",
+      "class": 3,
+      "subClass": 2,
+      "wins": 2,
+      "kills": 12,
+      "deaths": 10,
+      "points": 12
+    },
+    {
       "charName": "Dibob-jr",
       "class": 0,
       "subClass": 0,
       "wins": 5,
       "kills": 9,
       "deaths": 81,
-      "points": 12
-    },
-    {
-      "charName": "Shelldor",
-      "class": 1,
-      "subClass": 0,
-      "wins": 8,
-      "kills": 3,
-      "deaths": 145,
       "points": 12
     },
     {
@@ -793,12 +802,12 @@
       "points": 11
     },
     {
-      "charName": "-Kduzinho",
-      "class": 0,
+      "charName": "Shelldor",
+      "class": 1,
       "subClass": 0,
       "wins": 8,
-      "kills": 82,
-      "deaths": 141,
+      "kills": 3,
+      "deaths": 148,
       "points": 11
     },
     {
@@ -820,12 +829,12 @@
       "points": 10
     },
     {
-      "charName": "c4ladeX",
-      "class": 2,
-      "subClass": 3,
-      "wins": 5,
-      "kills": 48,
-      "deaths": 70,
+      "charName": "-Kduzinho",
+      "class": 0,
+      "subClass": 0,
+      "wins": 8,
+      "kills": 83,
+      "deaths": 144,
       "points": 10
     },
     {
@@ -847,12 +856,12 @@
       "points": 10
     },
     {
-      "charName": "MackOBRABO",
-      "class": 1,
-      "subClass": 1,
-      "wins": 9,
-      "kills": 77,
-      "deaths": 168,
+      "charName": "c4ladeX",
+      "class": 2,
+      "subClass": 3,
+      "wins": 5,
+      "kills": 49,
+      "deaths": 73,
       "points": 9
     },
     {
@@ -892,12 +901,21 @@
       "points": 8
     },
     {
-      "charName": "Mirinae",
-      "class": 0,
+      "charName": "MackOBRABO",
+      "class": 1,
       "subClass": 1,
-      "wins": 4,
-      "kills": 191,
-      "deaths": 34,
+      "wins": 9,
+      "kills": 78,
+      "deaths": 171,
+      "points": 8
+    },
+    {
+      "charName": "Zekiel",
+      "class": 3,
+      "subClass": 3,
+      "wins": 3,
+      "kills": 69,
+      "deaths": 48,
       "points": 8
     },
     {
@@ -910,21 +928,21 @@
       "points": 8
     },
     {
-      "charName": "F3N1X",
-      "class": 0,
-      "subClass": 0,
-      "wins": 9,
-      "kills": 226,
-      "deaths": 85,
-      "points": 7
-    },
-    {
       "charName": "FREDAO",
       "class": 1,
       "subClass": 0,
       "wins": 3,
       "kills": 193,
       "deaths": 18,
+      "points": 7
+    },
+    {
+      "charName": "Mirinae",
+      "class": 0,
+      "subClass": 1,
+      "wins": 4,
+      "kills": 193,
+      "deaths": 37,
       "points": 7
     },
     {
@@ -970,15 +988,6 @@
       "wins": 1,
       "kills": 29,
       "deaths": 8,
-      "points": 6
-    },
-    {
-      "charName": "Dcastro",
-      "class": 0,
-      "subClass": 0,
-      "wins": 2,
-      "kills": 20,
-      "deaths": 18,
       "points": 6
     },
     {
@@ -1036,15 +1045,6 @@
       "points": 6
     },
     {
-      "charName": "Tenshinham",
-      "class": 3,
-      "subClass": 2,
-      "wins": 1,
-      "kills": 5,
-      "deaths": 7,
-      "points": 6
-    },
-    {
       "charName": "ReiGnomio",
       "class": 3,
       "subClass": 3,
@@ -1099,18 +1099,36 @@
       "points": 6
     },
     {
-      "charName": "EudesJack",
-      "class": 2,
-      "subClass": 2,
+      "charName": "WINDOWS52",
+      "class": 1,
+      "subClass": 1,
       "wins": 1,
-      "kills": 0,
-      "deaths": 3,
+      "kills": 2,
+      "deaths": 5,
+      "points": 6
+    },
+    {
+      "charName": "Bacon-",
+      "class": 3,
+      "subClass": 0,
+      "wins": 7,
+      "kills": 1,
+      "deaths": 148,
       "points": 6
     },
     {
       "charName": "Dolch-II",
       "class": 3,
       "subClass": 3,
+      "wins": 1,
+      "kills": 0,
+      "deaths": 3,
+      "points": 6
+    },
+    {
+      "charName": "EudesJack",
+      "class": 2,
+      "subClass": 2,
       "wins": 1,
       "kills": 0,
       "deaths": 3,
@@ -1126,15 +1144,6 @@
       "points": 6
     },
     {
-      "charName": "GosthBr",
-      "class": 0,
-      "subClass": 0,
-      "wins": 2,
-      "kills": 0,
-      "deaths": 27,
-      "points": 6
-    },
-    {
       "charName": "AgroMan",
       "class": 2,
       "subClass": 3,
@@ -1144,12 +1153,12 @@
       "points": 5
     },
     {
-      "charName": "EnGi",
+      "charName": "Dcastro",
       "class": 0,
       "subClass": 0,
-      "wins": 6,
-      "kills": 15,
-      "deaths": 117,
+      "wins": 2,
+      "kills": 25,
+      "deaths": 21,
       "points": 5
     },
     {
@@ -1216,6 +1225,15 @@
       "points": 5
     },
     {
+      "charName": "GosthBr",
+      "class": 0,
+      "subClass": 0,
+      "wins": 2,
+      "kills": 0,
+      "deaths": 30,
+      "points": 5
+    },
+    {
       "charName": "ItzBruxo",
       "class": 2,
       "subClass": 250,
@@ -1243,6 +1261,15 @@
       "points": 4
     },
     {
+      "charName": "EnGi",
+      "class": 0,
+      "subClass": 0,
+      "wins": 6,
+      "kills": 15,
+      "deaths": 120,
+      "points": 4
+    },
+    {
       "charName": "-Escobarr-",
       "class": 0,
       "subClass": 0,
@@ -1267,15 +1294,6 @@
       "wins": 3,
       "kills": 5,
       "deaths": 79,
-      "points": 4
-    },
-    {
-      "charName": "A1-Cal1ca",
-      "class": 1,
-      "subClass": 0,
-      "wins": 1,
-      "kills": 3,
-      "deaths": 21,
       "points": 4
     },
     {
@@ -1333,13 +1351,13 @@
       "points": 3
     },
     {
-      "charName": "Zekiel",
-      "class": 3,
-      "subClass": 3,
-      "wins": 2,
-      "kills": 64,
-      "deaths": 45,
-      "points": 2
+      "charName": "A1-Cal1ca",
+      "class": 1,
+      "subClass": 0,
+      "wins": 1,
+      "kills": 3,
+      "deaths": 24,
+      "points": 3
     },
     {
       "charName": "-ChaosBR-",
@@ -1436,8 +1454,8 @@
       "class": 1,
       "subClass": 0,
       "wins": 1,
-      "kills": 97,
-      "deaths": 105,
+      "kills": 101,
+      "deaths": 108,
       "points": 0
     },
     {
@@ -1621,6 +1639,15 @@
       "points": 0
     },
     {
+      "charName": "ElPatron27",
+      "class": 2,
+      "subClass": 2,
+      "wins": 1,
+      "kills": 5,
+      "deaths": 42,
+      "points": 0
+    },
+    {
       "charName": "rmrmmrmrrmmm",
       "class": 2,
       "subClass": 1,
@@ -1636,15 +1663,6 @@
       "wins": 0,
       "kills": 4,
       "deaths": 6,
-      "points": 0
-    },
-    {
-      "charName": "ElPatron27",
-      "class": 2,
-      "subClass": 2,
-      "wins": 1,
-      "kills": 4,
-      "deaths": 39,
       "points": 0
     },
     {
@@ -1666,8 +1684,8 @@
       "points": 0
     },
     {
-      "charName": "Alkapone",
-      "class": 0,
+      "charName": "-K4TR1NA-",
+      "class": 1,
       "subClass": 1,
       "wins": 0,
       "kills": 3,
@@ -1675,8 +1693,8 @@
       "points": 0
     },
     {
-      "charName": "-K4TR1NA-",
-      "class": 1,
+      "charName": "Alkapone",
+      "class": 0,
       "subClass": 1,
       "wins": 0,
       "kills": 3,
@@ -1747,9 +1765,9 @@
       "points": 0
     },
     {
-      "charName": "WINDOWS52",
-      "class": 1,
-      "subClass": 1,
+      "charName": "SokraM",
+      "class": 3,
+      "subClass": 3,
       "wins": 0,
       "kills": 1,
       "deaths": 3,
@@ -1774,27 +1792,27 @@
       "points": 0
     },
     {
-      "charName": "SokraM",
-      "class": 3,
-      "subClass": 3,
-      "wins": 0,
-      "kills": 1,
-      "deaths": 3,
-      "points": 0
-    },
-    {
-      "charName": "-Archista",
-      "class": 3,
-      "subClass": 3,
+      "charName": "101101110",
+      "class": 0,
+      "subClass": 1,
       "wins": 0,
       "kills": 1,
       "deaths": 6,
       "points": 0
     },
     {
-      "charName": "101101110",
-      "class": 0,
-      "subClass": 1,
+      "charName": "BeneZadaa",
+      "class": 2,
+      "subClass": 2,
+      "wins": 0,
+      "kills": 1,
+      "deaths": 6,
+      "points": 0
+    },
+    {
+      "charName": "-Archista",
+      "class": 3,
+      "subClass": 3,
       "wins": 0,
       "kills": 1,
       "deaths": 6,
@@ -1810,12 +1828,12 @@
       "points": 0
     },
     {
-      "charName": "Bacon-",
-      "class": 3,
+      "charName": "Lyennn",
+      "class": 1,
       "subClass": 0,
-      "wins": 6,
-      "kills": 1,
-      "deaths": 145,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 3,
       "points": 0
     },
     {
@@ -1837,9 +1855,18 @@
       "points": 0
     },
     {
-      "charName": "Xofer1",
-      "class": 1,
-      "subClass": 2,
+      "charName": "-Ph4nToM-",
+      "class": 3,
+      "subClass": 3,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 3,
+      "points": 0
+    },
+    {
+      "charName": "-JJr",
+      "class": 0,
+      "subClass": 0,
       "wins": 0,
       "kills": 0,
       "deaths": 3,
@@ -1849,15 +1876,6 @@
       "charName": "Bambino",
       "class": 1,
       "subClass": 0,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 3,
-      "points": 0
-    },
-    {
-      "charName": "Luan-RS",
-      "class": 3,
-      "subClass": 3,
       "wins": 0,
       "kills": 0,
       "deaths": 3,
@@ -1882,9 +1900,27 @@
       "points": 0
     },
     {
-      "charName": "BeneZadaa",
-      "class": 2,
+      "charName": "Xofer1",
+      "class": 1,
       "subClass": 2,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 3,
+      "points": 0
+    },
+    {
+      "charName": "100COMPAIXAO",
+      "class": 0,
+      "subClass": 2,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 3,
+      "points": 0
+    },
+    {
+      "charName": "Loopks",
+      "class": 0,
+      "subClass": 3,
       "wins": 0,
       "kills": 0,
       "deaths": 3,
@@ -1909,6 +1945,15 @@
       "points": 0
     },
     {
+      "charName": "DennysonRR",
+      "class": 2,
+      "subClass": 1,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 3,
+      "points": 0
+    },
+    {
       "charName": "Kumaru",
       "class": 2,
       "subClass": 2,
@@ -1927,36 +1972,9 @@
       "points": 0
     },
     {
-      "charName": "Lyennn",
-      "class": 1,
-      "subClass": 0,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 3,
-      "points": 0
-    },
-    {
-      "charName": "-Ph4nToM-",
+      "charName": "Luan-RS",
       "class": 3,
       "subClass": 3,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 3,
-      "points": 0
-    },
-    {
-      "charName": "BritneySpyrO",
-      "class": 1,
-      "subClass": 1,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 3,
-      "points": 0
-    },
-    {
-      "charName": "100COMPAIXAO",
-      "class": 0,
-      "subClass": 2,
       "wins": 0,
       "kills": 0,
       "deaths": 3,
@@ -1972,26 +1990,17 @@
       "points": 0
     },
     {
+      "charName": "BCm1lgr4u",
+      "class": 2,
+      "subClass": 2,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 3,
+      "points": 0
+    },
+    {
       "charName": "-VanAugur",
       "class": 3,
-      "subClass": 3,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 3,
-      "points": 0
-    },
-    {
-      "charName": "-JJr",
-      "class": 0,
-      "subClass": 0,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 3,
-      "points": 0
-    },
-    {
-      "charName": "Loopks",
-      "class": 0,
       "subClass": 3,
       "wins": 0,
       "kills": 0,
@@ -2008,27 +2017,18 @@
       "points": 0
     },
     {
-      "charName": "Vanya-",
+      "charName": "BritneySpyrO",
       "class": 1,
       "subClass": 1,
       "wins": 0,
       "kills": 0,
-      "deaths": 6,
+      "deaths": 3,
       "points": 0
     },
     {
       "charName": "SaipanBR",
       "class": 2,
       "subClass": 2,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 6,
-      "points": 0
-    },
-    {
-      "charName": "PAJE-THC",
-      "class": 0,
-      "subClass": 0,
       "wins": 0,
       "kills": 0,
       "deaths": 6,
@@ -2044,6 +2044,15 @@
       "points": 0
     },
     {
+      "charName": "PAJE-THC",
+      "class": 0,
+      "subClass": 0,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 6,
+      "points": 0
+    },
+    {
       "charName": "Jooopw",
       "class": 1,
       "subClass": 1,
@@ -2053,12 +2062,12 @@
       "points": 0
     },
     {
-      "charName": "KokuN",
-      "class": 0,
-      "subClass": 2,
+      "charName": "Vanya-",
+      "class": 1,
+      "subClass": 1,
       "wins": 0,
       "kills": 0,
-      "deaths": 9,
+      "deaths": 6,
       "points": 0
     },
     {
@@ -2071,21 +2080,12 @@
       "points": 0
     },
     {
-      "charName": "PaoComRato",
-      "class": 3,
-      "subClass": 3,
+      "charName": "KokuN",
+      "class": 0,
+      "subClass": 2,
       "wins": 0,
       "kills": 0,
-      "deaths": 12,
-      "points": 0
-    },
-    {
-      "charName": "SiriusBlack",
-      "class": 3,
-      "subClass": 3,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 12,
+      "deaths": 9,
       "points": 0
     },
     {
@@ -2101,6 +2101,24 @@
       "charName": "-TeuMacho",
       "class": 2,
       "subClass": 2,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 12,
+      "points": 0
+    },
+    {
+      "charName": "SiriusBlack",
+      "class": 3,
+      "subClass": 3,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 12,
+      "points": 0
+    },
+    {
+      "charName": "PaoComRato",
+      "class": 3,
+      "subClass": 3,
       "wins": 0,
       "kills": 0,
       "deaths": 12,
@@ -2136,31 +2154,31 @@
   ],
   "aspirant": [
     {
+      "charName": "xAldebaran",
+      "class": 1,
+      "subClass": 0,
+      "wins": 24,
+      "kills": 398,
+      "deaths": 141,
+      "points": 102
+    },
+    {
       "charName": "EDworld777",
       "class": 3,
       "subClass": 3,
       "wins": 23,
-      "kills": 478,
-      "deaths": 151,
-      "points": 102
+      "kills": 484,
+      "deaths": 153,
+      "points": 101
     },
     {
       "charName": "KenpachZarak",
       "class": 3,
       "subClass": 3,
       "wins": 25,
-      "kills": 971,
+      "kills": 984,
       "deaths": 71,
-      "points": 96
-    },
-    {
-      "charName": "xAldebaran",
-      "class": 1,
-      "subClass": 0,
-      "wins": 23,
-      "kills": 386,
-      "deaths": 141,
-      "points": 96
+      "points": 95
     },
     {
       "charName": "TanKBlooD",
@@ -2172,15 +2190,6 @@
       "points": 90
     },
     {
-      "charName": "zVit0",
-      "class": 2,
-      "subClass": 2,
-      "wins": 19,
-      "kills": 227,
-      "deaths": 106,
-      "points": 85
-    },
-    {
       "charName": "DigaoSep",
       "class": 0,
       "subClass": 0,
@@ -2190,22 +2199,31 @@
       "points": 85
     },
     {
-      "charName": "Renatibo",
-      "class": 3,
-      "subClass": 3,
+      "charName": "zVit0",
+      "class": 2,
+      "subClass": 2,
       "wins": 19,
-      "kills": 351,
-      "deaths": 141,
-      "points": 82
+      "kills": 228,
+      "deaths": 108,
+      "points": 84
     },
     {
       "charName": "YUKON",
       "class": 2,
       "subClass": 3,
-      "wins": 17,
-      "kills": 411,
-      "deaths": 107,
-      "points": 76
+      "wins": 18,
+      "kills": 420,
+      "deaths": 109,
+      "points": 82
+    },
+    {
+      "charName": "Renatibo",
+      "class": 3,
+      "subClass": 3,
+      "wins": 19,
+      "kills": 362,
+      "deaths": 144,
+      "points": 81
     },
     {
       "charName": "Kazinho",
@@ -2213,8 +2231,8 @@
       "subClass": 0,
       "wins": 15,
       "kills": 68,
-      "deaths": 74,
-      "points": 75
+      "deaths": 77,
+      "points": 74
     },
     {
       "charName": "Ropheginwinn",
@@ -2230,9 +2248,18 @@
       "class": 0,
       "subClass": 1,
       "wins": 17,
-      "kills": 183,
-      "deaths": 116,
-      "points": 62
+      "kills": 184,
+      "deaths": 119,
+      "points": 61
+    },
+    {
+      "charName": "Re-Zero",
+      "class": 3,
+      "subClass": 3,
+      "wins": 12,
+      "kills": 300,
+      "deaths": 54,
+      "points": 59
     },
     {
       "charName": "OvskSM",
@@ -2240,17 +2267,17 @@
       "subClass": 1,
       "wins": 13,
       "kills": 0,
-      "deaths": 88,
-      "points": 60
+      "deaths": 91,
+      "points": 59
     },
     {
       "charName": "MVS-Mavi",
       "class": 0,
       "subClass": 2,
       "wins": 16,
-      "kills": 92,
-      "deaths": 141,
-      "points": 59
+      "kills": 93,
+      "deaths": 144,
+      "points": 58
     },
     {
       "charName": "Kahzin",
@@ -2280,15 +2307,6 @@
       "points": 54
     },
     {
-      "charName": "Re-Zero",
-      "class": 3,
-      "subClass": 3,
-      "wins": 11,
-      "kills": 288,
-      "deaths": 54,
-      "points": 53
-    },
-    {
       "charName": "MA1K0NHA",
       "class": 3,
       "subClass": 3,
@@ -2296,24 +2314,6 @@
       "kills": 259,
       "deaths": 159,
       "points": 51
-    },
-    {
-      "charName": "Meiow",
-      "class": 0,
-      "subClass": 0,
-      "wins": 10,
-      "kills": 134,
-      "deaths": 44,
-      "points": 50
-    },
-    {
-      "charName": "MANEIRAO-",
-      "class": 2,
-      "subClass": 3,
-      "wins": 13,
-      "kills": 121,
-      "deaths": 110,
-      "points": 50
     },
     {
       "charName": "Ministru",
@@ -2325,21 +2325,30 @@
       "points": 49
     },
     {
+      "charName": "Meiow",
+      "class": 0,
+      "subClass": 0,
+      "wins": 10,
+      "kills": 136,
+      "deaths": 46,
+      "points": 49
+    },
+    {
+      "charName": "MANEIRAO-",
+      "class": 2,
+      "subClass": 3,
+      "wins": 13,
+      "kills": 122,
+      "deaths": 113,
+      "points": 49
+    },
+    {
       "charName": "BigDunga",
       "class": 3,
       "subClass": 3,
       "wins": 15,
       "kills": 549,
       "deaths": 97,
-      "points": 47
-    },
-    {
-      "charName": "Bruxulino",
-      "class": 1,
-      "subClass": 0,
-      "wins": 12,
-      "kills": 150,
-      "deaths": 99,
       "points": 47
     },
     {
@@ -2358,6 +2367,15 @@
       "wins": 14,
       "kills": 161,
       "deaths": 155,
+      "points": 46
+    },
+    {
+      "charName": "Bruxulino",
+      "class": 1,
+      "subClass": 0,
+      "wins": 12,
+      "kills": 151,
+      "deaths": 102,
       "points": 46
     },
     {
@@ -2383,18 +2401,18 @@
       "class": 1,
       "subClass": 0,
       "wins": 14,
-      "kills": 93,
-      "deaths": 166,
-      "points": 44
+      "kills": 94,
+      "deaths": 169,
+      "points": 43
     },
     {
       "charName": "RatoAssad0",
       "class": 3,
       "subClass": 3,
       "wins": 13,
-      "kills": 35,
-      "deaths": 110,
-      "points": 44
+      "kills": 39,
+      "deaths": 113,
+      "points": 43
     },
     {
       "charName": "zBadBoy-",
@@ -2406,12 +2424,39 @@
       "points": 40
     },
     {
+      "charName": "MaSilverio",
+      "class": 1,
+      "subClass": 1,
+      "wins": 13,
+      "kills": 110,
+      "deaths": 166,
+      "points": 39
+    },
+    {
+      "charName": "ScreamA7X",
+      "class": 3,
+      "subClass": 3,
+      "wins": 10,
+      "kills": 24,
+      "deaths": 95,
+      "points": 39
+    },
+    {
       "charName": "Morganaaa",
       "class": 1,
       "subClass": 0,
       "wins": 11,
       "kills": 236,
       "deaths": 110,
+      "points": 37
+    },
+    {
+      "charName": "MulleKinhO",
+      "class": 0,
+      "subClass": 0,
+      "wins": 14,
+      "kills": 233,
+      "deaths": 158,
       "points": 37
     },
     {
@@ -2442,22 +2487,13 @@
       "points": 34
     },
     {
-      "charName": "MaSilverio",
-      "class": 1,
-      "subClass": 1,
-      "wins": 12,
-      "kills": 109,
-      "deaths": 165,
-      "points": 33
-    },
-    {
-      "charName": "ScreamA7X",
+      "charName": "Kepura",
       "class": 3,
       "subClass": 3,
-      "wins": 9,
-      "kills": 21,
-      "deaths": 94,
-      "points": 33
+      "wins": 7,
+      "kills": 53,
+      "deaths": 32,
+      "points": 34
     },
     {
       "charName": "DaviPetist13",
@@ -2469,39 +2505,12 @@
       "points": 32
     },
     {
-      "charName": "MulleKinhO",
-      "class": 0,
-      "subClass": 0,
-      "wins": 13,
-      "kills": 226,
-      "deaths": 158,
-      "points": 31
-    },
-    {
       "charName": "-Wesnyper-",
       "class": 0,
       "subClass": 0,
       "wins": 12,
       "kills": 72,
       "deaths": 140,
-      "points": 31
-    },
-    {
-      "charName": "SuFoKaXD",
-      "class": 0,
-      "subClass": 0,
-      "wins": 10,
-      "kills": 25,
-      "deaths": 121,
-      "points": 31
-    },
-    {
-      "charName": "GoodOrBad",
-      "class": 3,
-      "subClass": 2,
-      "wins": 10,
-      "kills": 9,
-      "deaths": 116,
       "points": 31
     },
     {
@@ -2523,15 +2532,6 @@
       "points": 31
     },
     {
-      "charName": "GatoDeBotas",
-      "class": 3,
-      "subClass": 3,
-      "wins": 10,
-      "kills": 190,
-      "deaths": 96,
-      "points": 30
-    },
-    {
       "charName": "AomineDaiki-",
       "class": 0,
       "subClass": 1,
@@ -2541,6 +2541,42 @@
       "points": 30
     },
     {
+      "charName": "SuFoKaXD",
+      "class": 0,
+      "subClass": 0,
+      "wins": 10,
+      "kills": 26,
+      "deaths": 124,
+      "points": 30
+    },
+    {
+      "charName": "CuDeGamba",
+      "class": 2,
+      "subClass": 2,
+      "wins": 8,
+      "kills": 9,
+      "deaths": 59,
+      "points": 30
+    },
+    {
+      "charName": "GoodOrBad",
+      "class": 3,
+      "subClass": 2,
+      "wins": 10,
+      "kills": 9,
+      "deaths": 119,
+      "points": 30
+    },
+    {
+      "charName": "GatoDeBotas",
+      "class": 3,
+      "subClass": 3,
+      "wins": 10,
+      "kills": 195,
+      "deaths": 99,
+      "points": 29
+    },
+    {
       "charName": "ToddyTauns",
       "class": 2,
       "subClass": 1,
@@ -2548,15 +2584,6 @@
       "kills": 0,
       "deaths": 122,
       "points": 29
-    },
-    {
-      "charName": "Kepura",
-      "class": 3,
-      "subClass": 3,
-      "wins": 6,
-      "kills": 46,
-      "deaths": 32,
-      "points": 28
     },
     {
       "charName": "AB3RCR0MBIE",
@@ -2595,15 +2622,6 @@
       "points": 27
     },
     {
-      "charName": "FABAOMONSTER",
-      "class": 3,
-      "subClass": 3,
-      "wins": 7,
-      "kills": 12,
-      "deaths": 83,
-      "points": 25
-    },
-    {
       "charName": "-Peralta-",
       "class": 0,
       "subClass": 2,
@@ -2622,12 +2640,12 @@
       "points": 24
     },
     {
-      "charName": "CuDeGamba",
-      "class": 2,
-      "subClass": 2,
+      "charName": "FABAOMONSTER",
+      "class": 3,
+      "subClass": 3,
       "wins": 7,
-      "kills": 9,
-      "deaths": 57,
+      "kills": 13,
+      "deaths": 86,
       "points": 24
     },
     {
@@ -2637,6 +2655,15 @@
       "wins": 10,
       "kills": 392,
       "deaths": 141,
+      "points": 23
+    },
+    {
+      "charName": "AcessoNegado",
+      "class": 3,
+      "subClass": 3,
+      "wins": 4,
+      "kills": 9,
+      "deaths": 23,
       "points": 23
     },
     {
@@ -2667,15 +2694,6 @@
       "points": 22
     },
     {
-      "charName": "konradi2",
-      "class": 2,
-      "subClass": 2,
-      "wins": 11,
-      "kills": 35,
-      "deaths": 165,
-      "points": 21
-    },
-    {
       "charName": "IMissYou-",
       "class": 2,
       "subClass": 2,
@@ -2685,12 +2703,12 @@
       "points": 21
     },
     {
-      "charName": "tekzik",
-      "class": 3,
-      "subClass": 3,
-      "wins": 6,
-      "kills": 45,
-      "deaths": 90,
+      "charName": "konradi2",
+      "class": 2,
+      "subClass": 2,
+      "wins": 11,
+      "kills": 38,
+      "deaths": 168,
       "points": 20
     },
     {
@@ -2721,6 +2739,15 @@
       "points": 19
     },
     {
+      "charName": "tekzik",
+      "class": 3,
+      "subClass": 3,
+      "wins": 6,
+      "kills": 45,
+      "deaths": 93,
+      "points": 19
+    },
+    {
       "charName": "RickSanches",
       "class": 3,
       "subClass": 2,
@@ -2748,15 +2775,6 @@
       "points": 18
     },
     {
-      "charName": "Tatsunari",
-      "class": 3,
-      "subClass": 0,
-      "wins": 7,
-      "kills": 89,
-      "deaths": 93,
-      "points": 18
-    },
-    {
       "charName": "lLan?ou",
       "class": 1,
       "subClass": 2,
@@ -2766,6 +2784,15 @@
       "points": 18
     },
     {
+      "charName": "Tatsunari",
+      "class": 3,
+      "subClass": 0,
+      "wins": 7,
+      "kills": 91,
+      "deaths": 96,
+      "points": 17
+    },
+    {
       "charName": "SalgadinhoCE",
       "class": 1,
       "subClass": 0,
@@ -2773,24 +2800,6 @@
       "kills": 15,
       "deaths": 5,
       "points": 17
-    },
-    {
-      "charName": "AcessoNegado",
-      "class": 3,
-      "subClass": 3,
-      "wins": 3,
-      "kills": 9,
-      "deaths": 21,
-      "points": 17
-    },
-    {
-      "charName": "KappaNinja",
-      "class": 3,
-      "subClass": 3,
-      "wins": 8,
-      "kills": 139,
-      "deaths": 122,
-      "points": 16
     },
     {
       "charName": "Hateration",
@@ -2820,21 +2829,21 @@
       "points": 16
     },
     {
-      "charName": "Razeck",
-      "class": 1,
-      "subClass": 0,
-      "wins": 5,
-      "kills": 11,
-      "deaths": 55,
-      "points": 16
-    },
-    {
       "charName": "Pepezera",
       "class": 3,
       "subClass": 3,
       "wins": 7,
       "kills": 201,
       "deaths": 112,
+      "points": 15
+    },
+    {
+      "charName": "KappaNinja",
+      "class": 3,
+      "subClass": 3,
+      "wins": 8,
+      "kills": 139,
+      "deaths": 125,
       "points": 15
     },
     {
@@ -2847,21 +2856,12 @@
       "points": 15
     },
     {
-      "charName": "Hasbulla",
-      "class": 3,
+      "charName": "Razeck",
+      "class": 1,
       "subClass": 0,
-      "wins": 4,
-      "kills": 2,
-      "deaths": 40,
-      "points": 15
-    },
-    {
-      "charName": "GFar",
-      "class": 2,
-      "subClass": 2,
-      "wins": 4,
-      "kills": 0,
-      "deaths": 39,
+      "wins": 5,
+      "kills": 11,
+      "deaths": 58,
       "points": 15
     },
     {
@@ -2874,13 +2874,31 @@
       "points": 15
     },
     {
+      "charName": "Hasbulla",
+      "class": 3,
+      "subClass": 0,
+      "wins": 4,
+      "kills": 2,
+      "deaths": 43,
+      "points": 14
+    },
+    {
+      "charName": "GFar",
+      "class": 2,
+      "subClass": 2,
+      "wins": 4,
+      "kills": 0,
+      "deaths": 42,
+      "points": 14
+    },
+    {
       "charName": "Gorin",
       "class": 0,
       "subClass": 1,
       "wins": 9,
-      "kills": 87,
-      "deaths": 125,
-      "points": 14
+      "kills": 89,
+      "deaths": 127,
+      "points": 13
     },
     {
       "charName": "EriniaBlood",
@@ -2889,15 +2907,6 @@
       "wins": 11,
       "kills": 145,
       "deaths": 185,
-      "points": 12
-    },
-    {
-      "charName": "Hallow",
-      "class": 1,
-      "subClass": 1,
-      "wins": 3,
-      "kills": 13,
-      "deaths": 26,
       "points": 12
     },
     {
@@ -2928,12 +2937,12 @@
       "points": 12
     },
     {
-      "charName": "FreNeTicO-l-",
-      "class": 3,
-      "subClass": 3,
-      "wins": 3,
+      "charName": "--SmouG--",
+      "class": 0,
+      "subClass": 2,
+      "wins": 2,
       "kills": 3,
-      "deaths": 28,
+      "deaths": 12,
       "points": 12
     },
     {
@@ -2964,6 +2973,15 @@
       "points": 11
     },
     {
+      "charName": "Hallow",
+      "class": 1,
+      "subClass": 1,
+      "wins": 3,
+      "kills": 15,
+      "deaths": 29,
+      "points": 11
+    },
+    {
       "charName": "Bodyyy",
       "class": 2,
       "subClass": 0,
@@ -2979,6 +2997,15 @@
       "wins": 2,
       "kills": 4,
       "deaths": 7,
+      "points": 11
+    },
+    {
+      "charName": "FreNeTicO-l-",
+      "class": 3,
+      "subClass": 3,
+      "wins": 3,
+      "kills": 3,
+      "deaths": 30,
       "points": 11
     },
     {
@@ -3009,12 +3036,30 @@
       "points": 10
     },
     {
+      "charName": "-AardWolf-",
+      "class": 2,
+      "subClass": 0,
+      "wins": 4,
+      "kills": 21,
+      "deaths": 50,
+      "points": 10
+    },
+    {
       "charName": "l--Zyzz--l",
       "class": 0,
       "subClass": 3,
       "wins": 2,
       "kills": 8,
       "deaths": 24,
+      "points": 10
+    },
+    {
+      "charName": "Licor43",
+      "class": 0,
+      "subClass": 2,
+      "wins": 3,
+      "kills": 2,
+      "deaths": 28,
       "points": 10
     },
     {
@@ -3072,15 +3117,6 @@
       "points": 9
     },
     {
-      "charName": "xSERAFIMx",
-      "class": 3,
-      "subClass": 2,
-      "wins": 5,
-      "kills": 78,
-      "deaths": 80,
-      "points": 8
-    },
-    {
       "charName": "Valkor",
       "class": 2,
       "subClass": 2,
@@ -3097,6 +3133,15 @@
       "kills": 11,
       "deaths": 21,
       "points": 8
+    },
+    {
+      "charName": "xSERAFIMx",
+      "class": 3,
+      "subClass": 2,
+      "wins": 5,
+      "kills": 79,
+      "deaths": 83,
+      "points": 7
     },
     {
       "charName": "-PaoKumOvO-",
@@ -3180,15 +3225,6 @@
       "points": 6
     },
     {
-      "charName": "Asteris",
-      "class": 3,
-      "subClass": 3,
-      "wins": 1,
-      "kills": 2,
-      "deaths": 12,
-      "points": 6
-    },
-    {
       "charName": "EstrelaHT",
       "class": 3,
       "subClass": 2,
@@ -3207,30 +3243,12 @@
       "points": 6
     },
     {
-      "charName": "--SmouG--",
-      "class": 0,
-      "subClass": 2,
-      "wins": 1,
-      "kills": 1,
-      "deaths": 9,
-      "points": 6
-    },
-    {
       "charName": "Psicologia",
       "class": 3,
       "subClass": 3,
       "wins": 1,
       "kills": 0,
       "deaths": 1,
-      "points": 6
-    },
-    {
-      "charName": "-Havockz",
-      "class": 2,
-      "subClass": 1,
-      "wins": 1,
-      "kills": 0,
-      "deaths": 3,
       "points": 6
     },
     {
@@ -3243,7 +3261,25 @@
       "points": 6
     },
     {
+      "charName": "-Havockz",
+      "class": 2,
+      "subClass": 1,
+      "wins": 1,
+      "kills": 0,
+      "deaths": 3,
+      "points": 6
+    },
+    {
       "charName": "--DUCATI--",
+      "class": 3,
+      "subClass": 3,
+      "wins": 1,
+      "kills": 0,
+      "deaths": 5,
+      "points": 6
+    },
+    {
+      "charName": "TrueRoxX",
       "class": 3,
       "subClass": 3,
       "wins": 1,
@@ -3333,6 +3369,15 @@
       "points": 5
     },
     {
+      "charName": "Asteris",
+      "class": 3,
+      "subClass": 3,
+      "wins": 1,
+      "kills": 2,
+      "deaths": 15,
+      "points": 5
+    },
+    {
       "charName": "PKziin",
       "class": 0,
       "subClass": 3,
@@ -3405,18 +3450,18 @@
       "points": 5
     },
     {
-      "charName": "TiaLoka",
-      "class": 1,
-      "subClass": 1,
+      "charName": "1Creative",
+      "class": 3,
+      "subClass": 0,
       "wins": 1,
       "kills": 0,
       "deaths": 18,
       "points": 5
     },
     {
-      "charName": "1Creative",
-      "class": 3,
-      "subClass": 0,
+      "charName": "TiaLoka",
+      "class": 1,
+      "subClass": 1,
       "wins": 1,
       "kills": 0,
       "deaths": 18,
@@ -3430,33 +3475,6 @@
       "kills": 0,
       "deaths": 33,
       "points": 5
-    },
-    {
-      "charName": "HisokaXD",
-      "class": 2,
-      "subClass": 3,
-      "wins": 3,
-      "kills": 55,
-      "deaths": 62,
-      "points": 4
-    },
-    {
-      "charName": "-AardWolf-",
-      "class": 2,
-      "subClass": 0,
-      "wins": 3,
-      "kills": 19,
-      "deaths": 50,
-      "points": 4
-    },
-    {
-      "charName": "XeraMyEggs",
-      "class": 2,
-      "subClass": 2,
-      "wins": 2,
-      "kills": 8,
-      "deaths": 26,
-      "points": 4
     },
     {
       "charName": "Nykor-",
@@ -3474,24 +3492,6 @@
       "wins": 1,
       "kills": 3,
       "deaths": 11,
-      "points": 4
-    },
-    {
-      "charName": "VeriidaS",
-      "class": 1,
-      "subClass": 1,
-      "wins": 1,
-      "kills": 2,
-      "deaths": 3,
-      "points": 4
-    },
-    {
-      "charName": "Licor43",
-      "class": 0,
-      "subClass": 2,
-      "wins": 2,
-      "kills": 2,
-      "deaths": 27,
       "points": 4
     },
     {
@@ -3513,21 +3513,21 @@
       "points": 4
     },
     {
+      "charName": "HisokaXD",
+      "class": 2,
+      "subClass": 3,
+      "wins": 3,
+      "kills": 61,
+      "deaths": 65,
+      "points": 3
+    },
+    {
       "charName": "TGLiiks",
       "class": 1,
       "subClass": 1,
       "wins": 3,
       "kills": 60,
       "deaths": 68,
-      "points": 3
-    },
-    {
-      "charName": "LadePicanha",
-      "class": 3,
-      "subClass": 3,
-      "wins": 1,
-      "kills": 11,
-      "deaths": 37,
       "points": 3
     },
     {
@@ -3558,12 +3558,30 @@
       "points": 3
     },
     {
+      "charName": "XeraMyEggs",
+      "class": 2,
+      "subClass": 2,
+      "wins": 2,
+      "kills": 9,
+      "deaths": 29,
+      "points": 3
+    },
+    {
       "charName": "Gamer-SC-",
       "class": 1,
       "subClass": 0,
       "wins": 1,
       "kills": 8,
       "deaths": 12,
+      "points": 3
+    },
+    {
+      "charName": "VeriidaS",
+      "class": 1,
+      "subClass": 1,
+      "wins": 1,
+      "kills": 2,
+      "deaths": 6,
       "points": 3
     },
     {
@@ -3582,6 +3600,15 @@
       "wins": 1,
       "kills": 17,
       "deaths": 27,
+      "points": 2
+    },
+    {
+      "charName": "LadePicanha",
+      "class": 3,
+      "subClass": 3,
+      "wins": 1,
+      "kills": 11,
+      "deaths": 40,
       "points": 2
     },
     {
@@ -3680,7 +3707,7 @@
       "subClass": 3,
       "wins": 1,
       "kills": 9,
-      "deaths": 27,
+      "deaths": 29,
       "points": 0
     },
     {
@@ -3783,6 +3810,15 @@
       "points": 0
     },
     {
+      "charName": "toatoa",
+      "class": 3,
+      "subClass": 0,
+      "wins": 1,
+      "kills": 3,
+      "deaths": 32,
+      "points": 0
+    },
+    {
       "charName": "Zefa-Preta",
       "class": 1,
       "subClass": 1,
@@ -3815,7 +3851,7 @@
       "subClass": 2,
       "wins": 0,
       "kills": 2,
-      "deaths": 15,
+      "deaths": 18,
       "points": 0
     },
     {
@@ -3828,15 +3864,6 @@
       "points": 0
     },
     {
-      "charName": "toatoa",
-      "class": 3,
-      "subClass": 0,
-      "wins": 1,
-      "kills": 2,
-      "deaths": 29,
-      "points": 0
-    },
-    {
       "charName": "Sushi-TK",
       "class": 0,
       "subClass": 0,
@@ -3846,8 +3873,8 @@
       "points": 0
     },
     {
-      "charName": "Oghur",
-      "class": 0,
+      "charName": "ANGELO-",
+      "class": 2,
       "subClass": 0,
       "wins": 0,
       "kills": 1,
@@ -3855,8 +3882,8 @@
       "points": 0
     },
     {
-      "charName": "ANGELO-",
-      "class": 2,
+      "charName": "Oghur",
+      "class": 0,
       "subClass": 0,
       "wins": 0,
       "kills": 1,
@@ -3914,7 +3941,7 @@
       "subClass": 0,
       "wins": 0,
       "kills": 1,
-      "deaths": 9,
+      "deaths": 12,
       "points": 0
     },
     {
@@ -3972,33 +3999,6 @@
       "points": 0
     },
     {
-      "charName": "YaangMau",
-      "class": 3,
-      "subClass": 3,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 0,
-      "points": 0
-    },
-    {
-      "charName": "TEKA-TRANS",
-      "class": 0,
-      "subClass": 0,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 0,
-      "points": 0
-    },
-    {
-      "charName": "Imbonha",
-      "class": 3,
-      "subClass": 3,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 0,
-      "points": 0
-    },
-    {
       "charName": "theKarma",
       "class": 0,
       "subClass": 0,
@@ -4017,12 +4017,66 @@
       "points": 0
     },
     {
+      "charName": "YaangMau",
+      "class": 3,
+      "subClass": 3,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 0,
+      "points": 0
+    },
+    {
+      "charName": "Imbonha",
+      "class": 3,
+      "subClass": 3,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 0,
+      "points": 0
+    },
+    {
       "charName": "HighMage",
       "class": 0,
       "subClass": 0,
       "wins": 0,
       "kills": 0,
       "deaths": 0,
+      "points": 0
+    },
+    {
+      "charName": "TEKA-TRANS",
+      "class": 0,
+      "subClass": 0,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 0,
+      "points": 0
+    },
+    {
+      "charName": "Tk-Maligno1",
+      "class": 0,
+      "subClass": 1,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 3,
+      "points": 0
+    },
+    {
+      "charName": "LuizHBjj",
+      "class": 2,
+      "subClass": 2,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 3,
+      "points": 0
+    },
+    {
+      "charName": "HeavensD00R",
+      "class": 3,
+      "subClass": 1,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 3,
       "points": 0
     },
     {
@@ -4035,18 +4089,9 @@
       "points": 0
     },
     {
-      "charName": "TR1C0L0R",
-      "class": 3,
-      "subClass": 3,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 3,
-      "points": 0
-    },
-    {
-      "charName": "ExuMirim7",
+      "charName": "YaangMau",
       "class": 0,
-      "subClass": 2,
+      "subClass": 0,
       "wins": 0,
       "kills": 0,
       "deaths": 3,
@@ -4071,18 +4116,18 @@
       "points": 0
     },
     {
-      "charName": "HeavensD00R",
-      "class": 3,
-      "subClass": 1,
+      "charName": "boxing2",
+      "class": 1,
+      "subClass": 2,
       "wins": 0,
       "kills": 0,
       "deaths": 3,
       "points": 0
     },
     {
-      "charName": "boxing2",
-      "class": 1,
-      "subClass": 2,
+      "charName": "xSerelepex",
+      "class": 0,
+      "subClass": 0,
       "wins": 0,
       "kills": 0,
       "deaths": 3,
@@ -4098,7 +4143,34 @@
       "points": 0
     },
     {
-      "charName": "xSerelepex",
+      "charName": "poppyz",
+      "class": 1,
+      "subClass": 0,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 3,
+      "points": 0
+    },
+    {
+      "charName": "Campa",
+      "class": 1,
+      "subClass": 2,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 3,
+      "points": 0
+    },
+    {
+      "charName": "lRodrigo",
+      "class": 2,
+      "subClass": 2,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 3,
+      "points": 0
+    },
+    {
+      "charName": "Ti0Chic0-",
       "class": 0,
       "subClass": 0,
       "wins": 0,
@@ -4125,51 +4197,6 @@
       "points": 0
     },
     {
-      "charName": "poppyz",
-      "class": 1,
-      "subClass": 0,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 3,
-      "points": 0
-    },
-    {
-      "charName": "Campa",
-      "class": 1,
-      "subClass": 2,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 3,
-      "points": 0
-    },
-    {
-      "charName": "Ti0Chic0-",
-      "class": 0,
-      "subClass": 0,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 3,
-      "points": 0
-    },
-    {
-      "charName": "YaangMau",
-      "class": 0,
-      "subClass": 0,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 3,
-      "points": 0
-    },
-    {
-      "charName": "VannaK-",
-      "class": 3,
-      "subClass": 3,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 3,
-      "points": 0
-    },
-    {
       "charName": "Xarz",
       "class": 0,
       "subClass": 0,
@@ -4179,7 +4206,7 @@
       "points": 0
     },
     {
-      "charName": "TrueRoxX",
+      "charName": "TR1C0L0R",
       "class": 3,
       "subClass": 3,
       "wins": 0,
@@ -4188,17 +4215,8 @@
       "points": 0
     },
     {
-      "charName": "Tk-Maligno1",
+      "charName": "ExuMirim7",
       "class": 0,
-      "subClass": 1,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 3,
-      "points": 0
-    },
-    {
-      "charName": "LuizHBjj",
-      "class": 2,
       "subClass": 2,
       "wins": 0,
       "kills": 0,
@@ -4206,9 +4224,9 @@
       "points": 0
     },
     {
-      "charName": "lRodrigo",
-      "class": 2,
-      "subClass": 2,
+      "charName": "VannaK-",
+      "class": 3,
+      "subClass": 3,
       "wins": 0,
       "kills": 0,
       "deaths": 3,
@@ -4233,15 +4251,6 @@
       "points": 0
     },
     {
-      "charName": "NonSense",
-      "class": 0,
-      "subClass": 0,
-      "wins": 0,
-      "kills": 0,
-      "deaths": 6,
-      "points": 0
-    },
-    {
       "charName": "Sinsalabin",
       "class": 3,
       "subClass": 3,
@@ -4251,9 +4260,9 @@
       "points": 0
     },
     {
-      "charName": "TheKing25",
-      "class": 2,
-      "subClass": 1,
+      "charName": "NonSense",
+      "class": 0,
+      "subClass": 0,
       "wins": 0,
       "kills": 0,
       "deaths": 6,
@@ -4269,6 +4278,15 @@
       "points": 0
     },
     {
+      "charName": "Dolch-II",
+      "class": 3,
+      "subClass": 3,
+      "wins": 0,
+      "kills": 0,
+      "deaths": 9,
+      "points": 0
+    },
+    {
       "charName": "yL34NDR0",
       "class": 1,
       "subClass": 1,
@@ -4278,9 +4296,9 @@
       "points": 0
     },
     {
-      "charName": "Dolch-II",
-      "class": 3,
-      "subClass": 3,
+      "charName": "TheKing25",
+      "class": 2,
+      "subClass": 1,
       "wins": 0,
       "kills": 0,
       "deaths": 9,
@@ -4355,7 +4373,7 @@
       "subClass": 3,
       "wins": 6,
       "kills": 0,
-      "deaths": 146,
+      "deaths": 149,
       "points": 0
     }
   ]
