@@ -4467,18 +4467,18 @@
       "points": 0
     },
     {
-      "charName": "Xarz",
-      "class": 0,
-      "subClass": 0,
+      "charName": "Campa",
+      "class": 1,
+      "subClass": 2,
       "wins": 0,
       "kills": 0,
       "deaths": 3,
       "points": 0
     },
     {
-      "charName": "Campa",
-      "class": 1,
-      "subClass": 2,
+      "charName": "Xarz",
+      "class": 0,
+      "subClass": 0,
       "wins": 0,
       "kills": 0,
       "deaths": 3,
@@ -4548,18 +4548,18 @@
       "points": 0
     },
     {
-      "charName": "yL34NDR0",
+      "charName": "Lhypeziking",
       "class": 1,
-      "subClass": 1,
+      "subClass": 0,
       "wins": 0,
       "kills": 0,
       "deaths": 9,
       "points": 0
     },
     {
-      "charName": "Lhypeziking",
+      "charName": "yL34NDR0",
       "class": 1,
-      "subClass": 0,
+      "subClass": 1,
       "wins": 0,
       "kills": 0,
       "deaths": 9,
